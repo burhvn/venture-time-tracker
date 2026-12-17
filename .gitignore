@@ -1,7 +1,13 @@
-# Your actual time data — never commit this
+# Your actual time data: never commit it
 time-data.json
+timers.json
+school-calendar.json
+data/
 
-# OS / editor cruft
+# Python / OS / editor cruft
+__pycache__/
+*.pyc
+.env
 .DS_Store
 Thumbs.db
 *.swp
